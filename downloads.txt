@@ -1,2 +1,0 @@
-PLAYLIST_DISCOGRAPHY_MODE=true
-https://open.spotify.com/playlist/3zWb89oPivlE1uciAmt8XL
