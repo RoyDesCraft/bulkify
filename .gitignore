@@ -61,3 +61,6 @@ Desktop.ini
 *.key
 *.p12
 *.pfx
+
+download_errors.log
+download_diagnostics/
