@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-23 13:02:09 +0100",
+  "input_url": "https://open.spotify.com/track/4QYRqkzfWhbnrjEFGuW0u9",
+  "page_url": "https://spotidownloader.com/en20",
+  "page_title": null,
+  "error": "Target page, context or browser has been closed\n=========================== logs ===========================\nwaiting for event \"download\"\n============================================================",
+  "buttons": [],
+  "visible_text": "",
+  "screenshot": null,
+  "html": null,
+  "capture_errors": [
+    "url/title: Page.title: Target page, context or browser has been closed",
+    "buttons: Locator.evaluate_all: Target page, context or browser has been closed",
+    "visible text: Locator.inner_text: Target page, context or browser has been closed",
+    "screenshot: Page.screenshot: Target page, context or browser has been closed",
+    "HTML: Page.content: Target page, context or browser has been closed"
+  ]
+}
