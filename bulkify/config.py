@@ -4,7 +4,7 @@ ROOT = Path(__file__).resolve().parent.parent
 
 SITE_URL = "https://spotidownloader.com/en20"
 DEFAULT_LINKS = [
-    "https://open.spotify.com/intl-fr/artist/56ZTgzPBDge0OvCGgMO3OY",
+    "https://open.spotify.com/intl-en/artist/56ZTgzPBDge0OvCGgMO3OY",
 ]
 LINKS_FILE = ROOT / "downloads.txt"
 MUSIC_DIR = Path(r"C:\Users\legof\OneDrive\Documents\music")

@@ -4,7 +4,7 @@ from . import output
 from . import config
 
 SETTING = "PLAYLIST_DISCOGRAPHY_MODE"
-SETTING_PATTERN = re.compile(r"(?:PLAYLIST_DISCOGRAPHY_MODE|MODE_DISCOGRAPHIE_PLAYLIST)\s*=\s*(\S*)", re.I)
+SETTING_PATTERN = re.compile(r"PLAYLIST_DISCOGRAPHY_MODE\s*=\s*(\S*)", re.I)
 
 
 def read_entries(path):

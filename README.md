@@ -22,7 +22,7 @@ exit
 
 The default input file is `downloads.txt`. Put one Spotify URL or search name
 on each line. Entries can use `artist:`, `album:`, `track:`, or `playlist:`
-prefixes. `MODE_DISCOGRAPHIE_PLAYLIST=true` makes playlist inputs expand to
+prefixes. `PLAYLIST_DISCOGRAPHY_MODE=true` makes playlist inputs expand to
 the discographies of their artists.
 
 Failed Spotify URLs are saved in `failed_downloads.txt` for retry. Successful

@@ -49,7 +49,7 @@ async def _scan_page(session, artist_id, start, end):
     try:
         report("Opening Spotify discography")
         await page.goto(
-            f"https://open.spotify.com/intl-fr/artist/{artist_id}/discography/all",
+            f"https://open.spotify.com/intl-en/artist/{artist_id}/discography/all",
             wait_until="domcontentloaded", timeout=60_000,
         )
         deadline = loop.time() + 12
