@@ -24,6 +24,10 @@ yarn-debug.log*
 yarn-error.log*
 pnpm-debug.log*
 
+download_checkpoint.json
+downloads.txt
+failed_downloads.txt
+
 *.tsbuildinfo
 .eslintcache
 

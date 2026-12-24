@@ -16,9 +16,25 @@ run --playlist-discography "https://open.spotify.com/playlist/..."
 run --input failed_downloads.txt
 run --resume
 run --show-browser
+repair --dry-run
+repair
+mode minimal
+mode normal
+mode full
 help
 exit
 ```
+
+`repair --dry-run` scans the music library, reports files it would rename or
+replace, and makes no changes. `repair` performs the scan, renames files where
+possible, and re-downloads tracks confirmed to be truncated. Use the dry run
+first to review the proposed changes.
+
+`mode minimal`, `mode normal`, and `mode full` change how much progress detail
+the interactive CLI displays. The setting applies to subsequent commands in
+that CLI session. You can also pass `--mode minimal`, `--mode normal`, or
+`--mode full` to a `run` or `repair` command. Use `run --help` to see all
+download options.
 
 The default input file is `downloads.txt`. Put one Spotify URL or search name
 on each line. Entries can use `artist:`, `album:`, `track:`, or `playlist:`
