@@ -1,4 +1,4 @@
-# Spotify downloader CLI
+# Bulkify CLI
 
 Run `run.bat` from this folder or double-click it to open the command prompt.
 It waits for a command before starting a download.
